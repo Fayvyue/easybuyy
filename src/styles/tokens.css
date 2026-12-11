@@ -1,0 +1,119 @@
+/* EasyBuyy Design System Tokens
+ * Refined Emerald & Amber flagship marketplace palette inspired by the EasyBuy prototype.
+ */
+
+:root {
+  /* Brand & Accents */
+  --color-primary: #0f6b4a;
+  --color-primary-hover: #0a5339;
+  --color-primary-active: #08422d;
+  --color-primary-soft: #e6f4ee;
+  --color-primary-border: #b8dfce;
+
+  --color-accent: #f6b72b;
+  --color-accent-hover: #e2a214;
+  --color-accent-text: #1b241e;
+
+  /* Promo Surfaces */
+  --color-promo-warm: #fde6b8;
+  --color-promo-warm-text: #7c4700;
+  --color-promo-cool: #dde8fc;
+  --color-promo-cool-text: #1c4180;
+
+  /* Neutral Surfaces */
+  --color-bg: #f6f7f4;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f3ef;
+  --color-surface-hover: #eef1ec;
+  --color-dark: #15221b;
+  --color-dark-elevated: #1e3026;
+
+  /* Text */
+  --color-text: #17231c;
+  --color-text-secondary: #4e5e54;
+  --color-text-muted: #6f7f75;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border: #e3e7df;
+  --color-border-strong: #cdd4c8;
+
+  /* Semantic */
+  --color-danger: #c93b2b;
+  --color-danger-soft: #fdeceb;
+  --color-success: #157f4b;
+  --color-success-soft: #e7f6ee;
+  --color-warning: #d9820b;
+  --color-warning-soft: #fef5e5;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(17, 34, 24, 0.05);
+  --shadow-sm: 0 2px 8px rgba(17, 34, 24, 0.06);
+  --shadow-md: 0 8px 24px rgba(17, 34, 24, 0.08);
+  --shadow-lg: 0 18px 42px rgba(17, 34, 24, 0.14);
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-gutter: 24px;
+  --header-height: 72px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-theme='dark'] {
+  --color-primary: #1c8c62;
+  --color-primary-hover: #24a373;
+  --color-primary-active: #167451;
+  --color-primary-soft: rgba(28, 140, 98, 0.16);
+  --color-primary-border: rgba(36, 163, 115, 0.42);
+
+  --color-accent: #f6b72b;
+  --color-accent-hover: #ffc748;
+  --color-accent-text: #111914;
+
+  --color-promo-warm: #3b2d17;
+  --color-promo-warm-text: #fbd38d;
+  --color-promo-cool: #1a2942;
+  --color-promo-cool-text: #a5c6ff;
+
+  --color-bg: #0e1512;
+  --color-surface: #151f1a;
+  --color-surface-subtle: #1d2a24;
+  --color-surface-hover: #24342c;
+  --color-dark: #0a100d;
+  --color-dark-elevated: #121c17;
+
+  --color-text: #edf3ef;
+  --color-text-secondary: #b7c5bc;
+  --color-text-muted: #8a9c91;
+  --color-text-inverse: #ffffff;
+
+  --color-border: #25342c;
+  --color-border-strong: #34493e;
+
+  --color-danger: #ef5b4c;
+  --color-danger-soft: rgba(239, 91, 76, 0.16);
+  --color-success: #34c77b;
+  --color-success-soft: rgba(52, 199, 123, 0.16);
+  --color-warning: #f5a623;
+  --color-warning-soft: rgba(245, 166, 35, 0.16);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.52);
+}

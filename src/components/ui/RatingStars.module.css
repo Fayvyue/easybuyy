@@ -1,0 +1,39 @@
+.compact,
+.full {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+}
+
+.starsRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.filledStar {
+  color: var(--color-accent);
+  fill: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.emptyStar {
+  color: var(--color-border-strong);
+  fill: transparent;
+  flex-shrink: 0;
+}
+
+.ratingValue {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.count {
+  color: var(--color-text-muted);
+}
+
+.reviewLink {
+  color: var(--color-primary);
+  font-weight: 500;
+}
